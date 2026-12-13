@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drsoorajpsuresh.github.io/hearthway-foundation/sitemap.xml
